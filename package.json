@@ -1,0 +1,21 @@
+{
+  "name": "magpie-agent-autoforge",
+  "version": "0.1.0",
+  "description": "AutoForge as a Magpie agent: pick one of Magpie's models for it on the Agents page",
+  "type": "module",
+  "files": [
+    "autoforge.agent.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "magpie",
+    "magpie-plugin",
+    "magpie-agent",
+    "autoforge"
+  ],
+  "license": "MIT",
+  "magpie": {
+    "agent": "./autoforge.agent.js"
+  }
+}
